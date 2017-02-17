@@ -7,3 +7,7 @@ Plot showing loss function on FaceNet as a function of the number of layers in t
 Here is equivelant for layer 1:
 
 ![output](https://github.com/jfrancis71/TensorFlowApps/blob/master/doc/images/FaceNetLayer1.png)
+
+Layer 2:
+
+![output](https://github.com/jfrancis71/TensorFlowApps/blob/master/doc/images/FaceNetLayer2.png)
