@@ -14,3 +14,10 @@ Layer 2:
 
 
 Incidentally also tried learning l1=8,l2=8,l3=8 and got error rate of .0354
+
+
+Plot of validation error versus training set size, horizontal axes in terms of 100's, ie 195 = 195,000 training samples.
+Methodology was to train until validation error deteriorated. Learning rate .01, momentum=0.9 with Nesterov.
+
+![output](https://github.com/jfrancis71/TensorFlowApps/blob/master/doc/images/FaceNetTrainingSetSize.png)
+
